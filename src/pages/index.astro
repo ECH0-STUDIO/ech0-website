@@ -240,6 +240,50 @@ img.h_partners_logo {
 	width: auto;
 	max-width: none;
 }
+.h_hero {
+	min-height: 80svh;
+	display: flex;
+	flex-direction: column;
+}
+.h_hero > .padding-global.height--full.zindex-2,
+.h_hero > .padding-global.height--full.zindex-2 > .container-full {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	height: auto;
+}
+.h_hero > .padding-global.height--full.zindex-2 > .container-full {
+	width: 100%;
+	max-width: none;
+	margin-left: 0;
+	margin-right: 0;
+	align-self: stretch;
+}
+.h_hero_content {
+	flex: 1 1 auto;
+	height: auto;
+	min-height: 40rem;
+}
+.h_services_card_graphic_rive {
+	position: relative;
+}
+.h_services_card_graphic_rive_poster {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	object-fit: cover;
+}
+.h_services_card_graphic_rive canvas {
+	position: relative;
+	z-index: 1;
+}
+@media screen and (max-width: 991px) {
+	.h_hero_content {
+		min-height: 42rem;
+	}
+}
 img::selection {
 	background: transparent;
 }
@@ -1675,7 +1719,7 @@ function initDesktopServiceMenu() {
               <div class="h_services_grid">
                 <div id="w-node-ab902207-626c-5a42-7c9c-cc3803e535a1-a38e34b3" class="h_services_card">
                   <div class="h_services_card_graphic">
-                    <div class="h_services_card_graphic_rive" data-rive-url="https://cdn.prod.website-files.com/67ec127269c9eeb8a38e34b1/6847cab0c24a1be7d8166f98_Ech0%20Main%20Graphic.riv" data-rive-state-machine="State Machine 1" data-rive-artboard="Artboard" data-rive-autoplay="true" data-rive-is-touch-scroll-enabled="false" data-rive-automatically-handle-events="false" data-rive-fit="cover" data-rive-alignment="center" data-animation-type="rive"><canvas style="height:100%;width:100%"></canvas></div>
+                    <div class="h_services_card_graphic_rive" data-rive-url="/documents/Ech0-Main-Graphic.riv" data-rive-state-machine="State Machine 1" data-rive-artboard="Artboard" data-rive-autoplay="true" data-rive-is-touch-scroll-enabled="false" data-rive-automatically-handle-events="false" data-rive-fit="cover" data-rive-alignment="center" data-animation-type="rive"><img src="/images/webflow-development-graphic.png" alt="" class="h_services_card_graphic_rive_poster"><canvas style="height:100%;width:100%"></canvas></div>
                   </div>
                   <div class="h_services_card_content">
                     <h3 class="text-color--primary-dark">Webflow development</h3>
