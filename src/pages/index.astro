@@ -235,6 +235,11 @@ button {
 img {
 	object-fit: cover;
 }
+img.h_partners_logo {
+	object-fit: contain;
+	width: auto;
+	max-width: none;
+}
 img::selection {
 	background: transparent;
 }
@@ -298,7 +303,7 @@ button:focus-visible,
 }
 .w-checkbox-input--inputType-custom.w--redirected-focus,
 .w-form-formradioinput--inputType-custom.w--redirected-focus {
-	box-shadow: none;
+	box-shadow: inset 0 0 0 1px var(--base--dark);
 }
 /*------------------------------------------------------------------------------------------------------*/
 /* Default Selection */
@@ -1411,7 +1416,7 @@ function initDesktopServiceMenu() {
               </div>
             </div>
             <div class="h_hero_highlight-wrap">
-              <a internal-link="var(--background--light)" href="/blog/ why-are-we-changing-our-branding" class="h_hero_highlight w-inline-block"><img src="/images/why-update-branding-ech0-studio-small-thumbnail.avif" loading="lazy" width="70" alt="Highlighted News &amp; Insights" class="h_hero_highlight_img">
+              <a internal-link="var(--background--light)" href="https://ech0.work/blog/why-are-we-changing-our-branding" class="h_hero_highlight w-inline-block"><img src="/images/why-update-branding-ech0-studio-small-thumbnail.avif" loading="lazy" width="70" alt="Highlighted News &amp; Insights" class="h_hero_highlight_img">
                 <div class="spacer-16px"></div>
                 <h2 class="heading-style-h5">Branding Update</h2>
                 <div class="h_hero_highlight_indicator">
@@ -1681,9 +1686,9 @@ function initDesktopServiceMenu() {
                 <div id="w-node-_113f7c49-34f3-b4f8-bd3b-d35632abbc59-a38e34b3" class="h_services_card">
                   <div class="h_services_card_graphic is-web">
                     <div class="h_services_card_graphic_element web2 w-embed"><svg width="100%" height="100%" viewbox="0 0 509 348" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g filter="url(#filter0_d_2455_368)">
+                        <g filter="url(#filter0_web2)">
                           <rect x="10" y="12" width="477" height="316" rx="24" fill="white" shape-rendering="crispEdges"></rect>
-                          <rect x="10.5" y="12.5" width="476" height="315" rx="23.5" stroke="url(#paint0_linear_2455_368)" shape-rendering="crispEdges"></rect>
+                          <rect x="10.5" y="12.5" width="476" height="315" rx="23.5" stroke="url(#paint0_web2)" shape-rendering="crispEdges"></rect>
                           <path d="M10 36C10 22.7452 20.7452 12 34 12H471C479.837 12 487 19.1634 487 28V52H10V36Z" fill="#767676"></path>
                           <circle cx="36" cy="32" r="6" fill="#FB67D1"></circle>
                           <circle cx="60" cy="32" r="6" fill="#FAD64C"></circle>
@@ -1691,26 +1696,26 @@ function initDesktopServiceMenu() {
                           <rect x="30" y="72" width="437" height="149" rx="10" fill="#EEEEEE"></rect>
                         </g>
                         <defs>
-                          <filter id="filter0_d_2455_368" x="0" y="0" width="509" height="348" filterunits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                            <feflood flood-opacity="0" result="BackgroundImageFix">
-                            <fecolormatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha">
-                            <feoffset dx="6" dy="4">
-                            <fegaussianblur stddeviation="8">
-                            <fecomposite in2="hardAlpha" operator="out">
-                            <fecolormatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0">
-                            <feblend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2455_368">
-                            <feblend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2455_368" result="shape">
-                          </feblend></feblend></fecolormatrix></fecomposite></fegaussianblur></feoffset></fecolormatrix></feflood></filter>
-                          <lineargradient id="paint0_linear_2455_368" x1="10" y1="12" x2="300.98" y2="451.233" gradientunits="userSpaceOnUse">
+                          <filter id="filter0_web2" x="0" y="0" width="509" height="348" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+                            <feOffset dx="6" dy="4"></feOffset>
+                            <feGaussianBlur stdDeviation="8"></feGaussianBlur>
+                            <feComposite in2="hardAlpha" operator="out"></feComposite>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"></feColorMatrix>
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_web2"></feBlend>
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_web2" result="shape"></feBlend>
+                          </filter>
+                          <linearGradient id="paint0_web2" x1="10" y1="12" x2="300.98" y2="451.233" gradientUnits="userSpaceOnUse">
                             <stop stop-color="#666666" stop-opacity="0.25"></stop>
                             <stop offset="1" stop-color="#666666" stop-opacity="0"></stop>
                           </lineargradient>
                         </defs>
                       </svg></div>
                     <div class="h_services_card_graphic_element web1 w-embed"><svg width="100%" height="100%" viewbox="0 0 509 348" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g filter="url(#filter0_d_2455_368)">
+                        <g filter="url(#filter0_web1)">
                           <rect x="10" y="12" width="477" height="316" rx="24" fill="white" shape-rendering="crispEdges"></rect>
-                          <rect x="10.5" y="12.5" width="476" height="315" rx="23.5" stroke="url(#paint0_linear_2455_368)" shape-rendering="crispEdges"></rect>
+                          <rect x="10.5" y="12.5" width="476" height="315" rx="23.5" stroke="url(#paint0_web1)" shape-rendering="crispEdges"></rect>
                           <path d="M10 36C10 22.7452 20.7452 12 34 12H471C479.837 12 487 19.1634 487 28V52H10V36Z" fill="#767676"></path>
                           <circle cx="36" cy="32" r="6" fill="#FB67D1"></circle>
                           <circle cx="60" cy="32" r="6" fill="#FAD64C"></circle>
@@ -1719,17 +1724,17 @@ function initDesktopServiceMenu() {
                           <rect x="266" y="72" width="202" height="149" rx="10" fill="#EEEEEE"></rect>
                         </g>
                         <defs>
-                          <filter id="filter0_d_2455_368" x="0" y="0" width="509" height="348" filterunits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                            <feflood flood-opacity="0" result="BackgroundImageFix">
-                            <fecolormatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha">
-                            <feoffset dx="6" dy="4">
-                            <fegaussianblur stddeviation="8">
-                            <fecomposite in2="hardAlpha" operator="out">
-                            <fecolormatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0">
-                            <feblend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2455_368">
-                            <feblend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2455_368" result="shape">
-                          </feblend></feblend></fecolormatrix></fecomposite></fegaussianblur></feoffset></fecolormatrix></feflood></filter>
-                          <lineargradient id="paint0_linear_2455_368" x1="10" y1="12" x2="300.98" y2="451.233" gradientunits="userSpaceOnUse">
+                          <filter id="filter0_web1" x="0" y="0" width="509" height="348" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+                            <feOffset dx="6" dy="4"></feOffset>
+                            <feGaussianBlur stdDeviation="8"></feGaussianBlur>
+                            <feComposite in2="hardAlpha" operator="out"></feComposite>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"></feColorMatrix>
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_web1"></feBlend>
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_web1" result="shape"></feBlend>
+                          </filter>
+                          <linearGradient id="paint0_web1" x1="10" y1="12" x2="300.98" y2="451.233" gradientUnits="userSpaceOnUse">
                             <stop stop-color="#666666" stop-opacity="0.25"></stop>
                             <stop offset="1" stop-color="#666666" stop-opacity="0"></stop>
                           </lineargradient>
@@ -1761,6 +1766,35 @@ function initDesktopServiceMenu() {
                               </g>
                               <defs>
                                 <clippath id="clip0_2486_368">
+                                  <rect width="28" height="28" fill="white" transform="translate(0 0.666504)"></rect>
+                                </clippath>
+                              </defs>
+                            </svg></div>
+                          <div class="h_services_card_graphic_right_menu_item w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 28 28" fill="none">
+                              <path d="M4.66675 22.1667H23.3334M4.66675 17.5L9.33341 10.5L14.0001 12.8333L18.6667 7L23.3334 11.6667" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg></div>
+                          <div class="h_services_card_graphic_right_menu_item w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 24 24" fill="none">
+                              <path d="M2 12.204C2 9.915 2 8.771 2.52 7.823C3.038 6.874 3.987 6.286 5.884 5.108L7.884 3.867C9.889 2.622 10.892 2 12 2C13.108 2 14.11 2.622 16.116 3.867L18.116 5.108C20.013 6.286 20.962 6.874 21.481 7.823C22 8.772 22 9.915 22 12.203V13.725C22 17.625 22 19.576 20.828 20.788C19.656 22 17.771 22 14 22H10C6.229 22 4.343 22 3.172 20.788C2.001 19.576 2 17.626 2 13.725V12.204Z" stroke="currentColor" stroke-width="1.5"></path>
+                              <path d="M12 15V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                            </svg></div>
+                          <div class="h_services_card_graphic_right_menu_item w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 28 28" fill="none">
+                              <path d="M7.00008 22.167V11.667C7.00008 9.81048 7.73758 8.03 9.05033 6.71724C10.3631 5.40449 12.1436 4.66699 14.0001 4.66699C15.8566 4.66699 17.6371 5.40449 18.9498 6.71724C20.2626 8.03 21.0001 9.81048 21.0001 11.667V22.167M7.00008 22.167H21.0001M7.00008 22.167H4.66675M21.0001 22.167H23.3334M12.8334 25.667H15.1667" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M14.0002 4.66683C14.6445 4.66683 15.1668 4.14449 15.1668 3.50016C15.1668 2.85583 14.6445 2.3335 14.0002 2.3335C13.3558 2.3335 12.8335 2.85583 12.8335 3.50016C12.8335 4.14449 13.3558 4.66683 14.0002 4.66683Z" stroke="currentColor" stroke-width="2"></path>
+                            </svg></div>
+                          <div class="h_services_card_graphic_right_menu_item w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 28 28" fill="none">
+                              <path d="M10.6656 25.1829C8.73601 24.6066 6.98845 23.5407 5.59292 22.0889C6.0419 21.5564 6.32178 20.902 6.39675 20.2095C6.47172 19.517 6.33837 18.8179 6.01376 18.2017C5.68916 17.5854 5.18806 17.08 4.57459 16.7502C3.96112 16.4203 3.26319 16.281 2.57009 16.35C2.41184 15.5767 2.33249 14.7892 2.33326 13.9998C2.33326 12.7806 2.51992 11.6046 2.86759 10.4998H2.91659C3.51145 10.5 4.09654 10.3486 4.61662 10.0598C5.1367 9.77107 5.5746 9.35454 5.88898 8.84954C6.20336 8.34455 6.38385 7.76776 6.41339 7.17363C6.44294 6.57951 6.32057 5.98766 6.05784 5.45397C7.42595 4.18104 9.07982 3.25538 10.8803 2.75488C11.1733 3.33028 11.6198 3.8134 12.1704 4.15077C12.721 4.48814 13.3542 4.66663 13.9999 4.66647C14.6457 4.66663 15.2788 4.48814 15.8294 4.15077C16.38 3.8134 16.8265 3.33028 17.1196 2.75488C18.92 3.25538 20.5739 4.18104 21.942 5.45397C21.6774 5.9914 21.5551 6.58776 21.5869 7.18597C21.6187 7.78419 21.8035 8.36422 22.1236 8.87056C22.4438 9.37691 22.8885 9.7926 23.4153 10.0779C23.9421 10.3631 24.5333 10.5084 25.1323 10.4998C25.4874 11.6325 25.6676 12.8127 25.6666 13.9998C25.6666 14.8048 25.5849 15.5911 25.4298 16.3506C24.7367 16.2816 24.0387 16.4209 23.4253 16.7508C22.8118 17.0806 22.3107 17.586 21.9861 18.2023C21.6615 18.8185 21.5281 19.5176 21.6031 20.2101C21.6781 20.9026 21.9579 21.557 22.4069 22.0895C21.0113 23.5411 19.2638 24.6068 17.3343 25.1829C17.1077 24.4766 16.6627 23.8606 16.0634 23.4235C15.4642 22.9864 14.7416 22.7509 13.9999 22.7509C13.2582 22.7509 12.5357 22.9864 11.9364 23.4235C11.3372 23.8606 10.8922 24.4766 10.6656 25.1829Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                              <path d="M13.9998 18.0832C14.5361 18.0832 15.067 17.9776 15.5625 17.7723C16.0579 17.5671 16.508 17.2664 16.8872 16.8872C17.2664 16.508 17.5671 16.0579 17.7723 15.5625C17.9776 15.067 18.0832 14.5361 18.0832 13.9998C18.0832 13.4636 17.9776 12.9326 17.7723 12.4372C17.5671 11.9418 17.2664 11.4917 16.8872 11.1125C16.508 10.7333 16.0579 10.4325 15.5625 10.2273C15.067 10.0221 14.5361 9.9165 13.9998 9.9165C12.9169 9.9165 11.8783 10.3467 11.1125 11.1125C10.3467 11.8783 9.9165 12.9169 9.9165 13.9998C9.9165 15.0828 10.3467 16.1214 11.1125 16.8872C11.8783 17.653 12.9169 18.0832 13.9998 18.0832Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                            </svg></div>
+                        </div>
+                      </div>
+                      <div class="h_services_card_graphic_right"><img src="/images/product-design-graphic-2.avif" loading="lazy" alt="" class="h_services_card_graphic_right_img">
+                        <div class="h_services_card_graphic_right_menu">
+                          <div class="h_services_card_graphic_right_menu_item w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewbox="0 0 28 29" fill="none">
+                              <g clip-path="url(#clip0_2486_368_right)">
+                                <path d="M24.4378 7.73664L14.3266 3.06997C14.2243 3.02259 14.1128 2.99805 14 2.99805C13.8872 2.99805 13.7757 3.02259 13.6733 3.06997L3.5622 7.73664C3.42719 7.79912 3.31293 7.89901 3.23298 8.02446C3.15302 8.14991 3.11072 8.29565 3.11109 8.44442V21.6666C3.11072 21.8154 3.15302 21.9611 3.23298 22.0866C3.31293 22.212 3.42719 22.3119 3.5622 22.3744L13.6733 27.0411C13.7757 27.0885 13.8872 27.113 14 27.113C14.1128 27.113 14.2243 27.0885 14.3266 27.0411L24.4378 22.3744C24.5728 22.3119 24.687 22.212 24.767 22.0866C24.8469 21.9611 24.8892 21.8154 24.8889 21.6666V8.44442C24.8892 8.29565 24.8469 8.14991 24.767 8.02446C24.687 7.89901 24.5728 7.79912 24.4378 7.73664ZM14 4.63331L22.2522 8.44442L14 12.2555L5.74775 8.44442L14 4.63331ZM4.66664 9.65775L13.2222 13.6089V25.12L4.66664 21.1689V9.65775ZM14.7778 25.12V13.6089L23.3333 9.65775V21.1689L14.7778 25.12Z" fill="currentColor"></path>
+                              </g>
+                              <defs>
+                                <clippath id="clip0_2486_368_right">
                                   <rect width="28" height="28" fill="white" transform="translate(0 0.666504)"></rect>
                                 </clippath>
                               </defs>
