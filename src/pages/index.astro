@@ -264,20 +264,57 @@ img.h_partners_logo {
 	height: auto;
 	min-height: 40rem;
 }
-.h_services_card_graphic_rive {
+.h_webflow_graphic {
 	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
 }
-.h_services_card_graphic_rive_poster {
+.h_webflow_graphic_base,
+.h_webflow_graphic_bolts {
 	position: absolute;
 	inset: 0;
 	width: 100%;
 	height: 100%;
+}
+.h_webflow_graphic_base {
 	max-width: none;
 	object-fit: cover;
 }
-.h_services_card_graphic_rive canvas {
-	position: relative;
+.h_webflow_graphic_bolts {
 	z-index: 1;
+	pointer-events: none;
+}
+.h_webflow_bolt {
+	fill: none;
+	stroke: #eafff4;
+	stroke-width: 5;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-dasharray: 10 90;
+	filter: drop-shadow(0 0 3px #7ad0a8) drop-shadow(0 0 8px #7ad0a8);
+	animation: h-webflow-bolt 2.8s linear infinite;
+}
+.h_webflow_bolt.is-slow {
+	stroke-width: 4;
+	stroke-dasharray: 8 92;
+	animation-duration: 3.6s;
+}
+.h_webflow_bolt.is-delay {
+	animation-delay: -1.2s;
+}
+.h_webflow_bolt.is-delay-2 {
+	animation-delay: -2.1s;
+}
+@keyframes h-webflow-bolt {
+	to { stroke-dashoffset: -100; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.h_webflow_bolt {
+		animation: none;
+		stroke-dasharray: none;
+		opacity: 0.55;
+	}
 }
 @media screen and (max-width: 991px) {
 	.h_hero_content {
@@ -1719,7 +1756,23 @@ function initDesktopServiceMenu() {
               <div class="h_services_grid">
                 <div id="w-node-ab902207-626c-5a42-7c9c-cc3803e535a1-a38e34b3" class="h_services_card">
                   <div class="h_services_card_graphic">
-                    <div class="h_services_card_graphic_rive" data-rive-url="/documents/Ech0-Main-Graphic.riv" data-rive-state-machine="State Machine 1" data-rive-artboard="Artboard" data-rive-autoplay="true" data-rive-is-touch-scroll-enabled="false" data-rive-automatically-handle-events="false" data-rive-fit="cover" data-rive-alignment="center" data-animation-type="rive"><img src="/images/webflow-development-graphic.png" alt="" class="h_services_card_graphic_rive_poster"><canvas style="height:100%;width:100%"></canvas></div>
+                    <div class="h_webflow_graphic" aria-hidden="true">
+                      <img src="/images/webflow-development-graphic.png" alt="" class="h_webflow_graphic_base">
+                      <svg class="h_webflow_graphic_bolts" viewBox="0 0 1570 642" preserveAspectRatio="xMidYMid slice">
+                        <path class="h_webflow_bolt" pathLength="100" d="M248 98 H378 Q410 98 410 130 V262 Q410 294 378 294 H246 Q214 294 214 262 V130 Q214 98 246 98 Z"></path>
+                        <path class="h_webflow_bolt is-delay" pathLength="100" d="M674 163 H898 Q942 163 942 207 V434 Q942 478 898 478 H672 Q628 478 628 434 V207 Q628 163 672 163 Z"></path>
+                        <path class="h_webflow_bolt is-slow is-delay-2" pathLength="100" d="M1260 50 H1390 Q1422 50 1422 82 V204 Q1422 236 1390 236 H1258 Q1226 236 1226 204 V82 Q1226 50 1258 50 Z"></path>
+                        <path class="h_webflow_bolt is-slow" pathLength="100" d="M78 479 H142 Q172 479 172 509 V560 Q172 590 142 590 H80 Q50 590 50 560 V509 Q50 479 78 479 Z"></path>
+                        <path class="h_webflow_bolt is-delay" pathLength="100" d="M311 96 V48 H785 V161"></path>
+                        <path class="h_webflow_bolt is-slow is-delay" pathLength="100" d="M411 196 H520 V390 H626"></path>
+                        <path class="h_webflow_bolt is-delay-2" pathLength="100" d="M944 328 H1323 V236"></path>
+                        <path class="h_webflow_bolt is-slow" pathLength="100" d="M944 407 H1528"></path>
+                        <path class="h_webflow_bolt is-delay" pathLength="100" d="M1323 236 V600"></path>
+                        <path class="h_webflow_bolt is-slow is-delay-2" pathLength="100" d="M176 576 H785 V478"></path>
+                        <path class="h_webflow_bolt" pathLength="100" d="M70 170 V470"></path>
+                        <path class="h_webflow_bolt is-delay-2" pathLength="100" d="M477 390 V600"></path>
+                      </svg>
+                    </div>
                   </div>
                   <div class="h_services_card_content">
                     <h3 class="text-color--primary-dark">Webflow development</h3>
