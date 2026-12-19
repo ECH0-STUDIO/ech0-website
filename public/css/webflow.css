@@ -1783,6 +1783,9 @@ textarea.w-select {
   padding: 10px;
   background-color: #dddddd;
 }
+.w-dyn-list:has(> .w-dyn-items > .w-dyn-item) > .w-dyn-empty {
+  display: none;
+}
 .w-dyn-hide {
   display: none !important;
 }
