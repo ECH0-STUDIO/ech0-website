@@ -287,19 +287,20 @@ img.h_partners_logo {
 }
 .h_webflow_bolt {
 	fill: none;
-	stroke: #c5edd8;
-	stroke-width: 2.5;
+	stroke: #8fd4b4;
+	stroke-width: 3.25;
 	stroke-linecap: round;
 	stroke-linejoin: round;
-	stroke-dasharray: 7 93;
+	stroke-dasharray: 12 88;
+	vector-effect: non-scaling-stroke;
 	opacity: 0;
-	filter: drop-shadow(0 0 2.5px rgba(122, 208, 168, 0.4));
-	animation: h-webflow-bolt 8s ease-in-out infinite;
+	filter: drop-shadow(0 0 4px rgba(122, 208, 168, 0.7));
+	animation: h-webflow-bolt 7s ease-in-out infinite;
 }
 .h_webflow_bolt.is-slow {
-	stroke-width: 2.25;
-	stroke-dasharray: 6 94;
-	animation-duration: 10s;
+	stroke-width: 3;
+	stroke-dasharray: 10 90;
+	animation-duration: 8.5s;
 }
 .h_webflow_bolt.is-delay {
 	animation-delay: 2.4s;
@@ -312,8 +313,8 @@ img.h_partners_logo {
 }
 @keyframes h-webflow-bolt {
 	0% { stroke-dashoffset: 0; opacity: 0; }
-	16% { opacity: 0.62; }
-	58% { opacity: 0.5; }
+	16% { opacity: 0.95; }
+	58% { opacity: 0.82; }
 	80% { opacity: 0; }
 	100% { stroke-dashoffset: -100; opacity: 0; }
 }
@@ -321,7 +322,7 @@ img.h_partners_logo {
 	.h_webflow_bolt {
 		animation: none;
 		stroke-dasharray: none;
-		opacity: 0.22;
+		opacity: 0.28;
 	}
 }
 @media screen and (max-width: 991px) {
