@@ -1,3 +1,15 @@
+---
+import { sanityClient } from '../lib/sanity';
+const allWorks = await sanityClient.fetch(`*[_type == "work"]{
+  _id,
+  title,
+  "slug": slug.current,
+  thumbnailUrl,
+  "categories": categories[]->name
+}`);
+const shuffledWorks = allWorks.sort(() => 0.5 - Math.random());
+const works = shuffledWorks.slice(0, 3);
+---
 <!DOCTYPE html>
 <!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Wed Apr 22 2026 15:21:43 GMT+0000 (Coordinated Universal Time)  -->
 <html data-wf-page="68078c5cc0e7b8bd4070077f" data-wf-site="67ec127269c9eeb8a38e34b1" lang="en">
@@ -2076,27 +2088,35 @@ window.addEventListener('beforeunload', () => {
               </div>
               <div class="spacer-64px"></div>
               <div class="w-dyn-list">
+                {works.length > 0 ? (
                 <div role="list" class="h_works_list w-dyn-items">
+                  {works.map((work: any) => (
                   <div role="listitem" class="h_works_card w-dyn-item">
-                    <a aria-label="View more of this project" data-image-id="" href="#" class="h_works_card_link w-inline-block"><img src="https://d3e54v103j8qbb.cloudfront.net/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" width="70" data-image-id="" alt="" class="h_works_card_img w-dyn-bind-empty">
+                    <a aria-label="View more of this project" data-image-id={work._id} href={`/works/${work.slug}`} class="h_works_card_link w-inline-block">
+                      <img src={work.thumbnailUrl || "https://d3e54v103j8qbb.cloudfront.net/plugins/Basic/assets/placeholder.60f9b1840c.svg"} loading="lazy" width="70" data-image-id={work._id} alt={work.title} class="h_works_card_img is-work">
                       <div class="spacer-16px"></div>
-                      <h3 class="heading-style-h4 w-dyn-bind-empty"></h3>
+                      <h3 class="heading-style-h4">{work.title}</h3>
                       <div class="spacer-12px"></div>
-                      <div class="w-dyn-bind-empty"></div>
+                      <div>{work.categories && work.categories[0] ? work.categories[0] : ""}</div>
                     </a>
                     <div class="h_works_categories w-dyn-list">
                       <div role="list" class="h_works_categories-list w-dyn-items">
+                        {work.categories && work.categories.map((cat: string) => (
                         <div role="listitem" class="w-dyn-item">
-                          <div class="h_works_category w-dyn-bind-empty"></div>
+                          <div class="h_works_category">{cat}</div>
                         </div>
+                        ))}
                       </div>
                     </div>
                     <div class="h_works_card-loader"></div>
                   </div>
+                  ))}
                 </div>
+                ) : (
                 <div class="w-dyn-empty">
                   <div>No items found.</div>
                 </div>
+                )}
               </div>
             </div>
           </div>

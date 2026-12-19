@@ -1203,6 +1203,7 @@ window.addEventListener('beforeunload', () => {
               <h1 class="super-text">Our works</h1>
               <div class="spacer-64px"></div>
               <div class="w-dyn-list">
+                {works.length > 0 ? (
                 <div role="list" class="h_works_list w-dyn-items">
                   {works.map((work: any) => (
                   <div role="listitem" class="h_works_card w-dyn-item">
@@ -1226,9 +1227,11 @@ window.addEventListener('beforeunload', () => {
                   </div>
                   ))}
                 </div>
+                ) : (
                 <div class="w-dyn-empty">
                   <div>No items found.</div>
                 </div>
+                )}
               </div>
             </div>
           </div>
