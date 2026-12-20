@@ -285,44 +285,43 @@ img.h_partners_logo {
 	z-index: 1;
 	pointer-events: none;
 }
-.h_webflow_bolt {
+.h_webflow_light {
 	fill: none;
-	stroke: #8fd4b4;
-	stroke-width: 3.25;
+	stroke: #93FECC;
+	stroke-width: 2;
 	stroke-linecap: round;
 	stroke-linejoin: round;
-	stroke-dasharray: 12 88;
-	vector-effect: non-scaling-stroke;
+	stroke-dasharray: 42 58;
 	opacity: 0;
-	filter: drop-shadow(0 0 4px rgba(122, 208, 168, 0.7));
-	animation: h-webflow-bolt 7s ease-in-out infinite;
+	animation: h-webflow-light 7s ease-in-out infinite;
 }
-.h_webflow_bolt.is-slow {
-	stroke-width: 3;
-	stroke-dasharray: 10 90;
+.h_webflow_light.is-short {
+	stroke-dasharray: 70 30;
+}
+.h_webflow_light.is-slow {
 	animation-duration: 8.5s;
 }
-.h_webflow_bolt.is-delay {
+.h_webflow_light.is-delay {
 	animation-delay: 2.4s;
 }
-.h_webflow_bolt.is-delay-2 {
+.h_webflow_light.is-delay-2 {
 	animation-delay: 4.8s;
 }
-.h_webflow_bolt.is-delay-3 {
+.h_webflow_light.is-delay-3 {
 	animation-delay: 6.6s;
 }
-@keyframes h-webflow-bolt {
+@keyframes h-webflow-light {
 	0% { stroke-dashoffset: 0; opacity: 0; }
-	16% { opacity: 0.95; }
-	58% { opacity: 0.82; }
+	16% { opacity: 1; }
+	58% { opacity: 0.96; }
 	80% { opacity: 0; }
 	100% { stroke-dashoffset: -100; opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-	.h_webflow_bolt {
+	.h_webflow_light {
 		animation: none;
 		stroke-dasharray: none;
-		opacity: 0.28;
+		opacity: 1;
 	}
 }
 @media screen and (max-width: 991px) {
@@ -1766,16 +1765,13 @@ function initDesktopServiceMenu() {
                 <div id="w-node-ab902207-626c-5a42-7c9c-cc3803e535a1-a38e34b3" class="h_services_card">
                   <div class="h_services_card_graphic">
                     <div class="h_webflow_graphic" aria-hidden="true">
-                      <img src="/images/webflow-development-graphic.png" alt="" class="h_webflow_graphic_base">
+                      <img src="/images/webflow-development-graphic-base.png" alt="" class="h_webflow_graphic_base">
                       <svg class="h_webflow_graphic_bolts" viewBox="0 0 1570 642" preserveAspectRatio="xMidYMid slice">
-                        <path class="h_webflow_bolt" pathLength="100" d="M248 98 H378 Q410 98 410 130 V262 Q410 294 378 294 H246 Q214 294 214 262 V130 Q214 98 246 98 Z"></path>
-                        <path class="h_webflow_bolt is-delay" pathLength="100" d="M674 163 H898 Q942 163 942 207 V434 Q942 478 898 478 H672 Q628 478 628 434 V207 Q628 163 672 163 Z"></path>
-                        <path class="h_webflow_bolt is-slow is-delay-2" pathLength="100" d="M1260 50 H1390 Q1422 50 1422 82 V204 Q1422 236 1390 236 H1258 Q1226 236 1226 204 V82 Q1226 50 1258 50 Z"></path>
-                        <path class="h_webflow_bolt is-delay-3" pathLength="100" d="M311 96 V48 H785 V161"></path>
-                        <path class="h_webflow_bolt is-slow is-delay" pathLength="100" d="M411 196 H520 V390 H626"></path>
-                        <path class="h_webflow_bolt is-delay-2" pathLength="100" d="M944 328 H1323 V236"></path>
-                        <path class="h_webflow_bolt is-slow is-delay-3" pathLength="100" d="M176 576 H785 V478"></path>
-                        <path class="h_webflow_bolt is-delay" pathLength="100" d="M1323 236 V600"></path>
+                        <path class="h_webflow_light is-short" pathLength="100" d="M373 95 H392 Q410 95 410 113 V182"></path>
+                        <path class="h_webflow_light is-delay" pathLength="100" d="M670 159 H900 Q945 159 945 204 V435 Q945 480 900 480 H670 Q624 480 624 435 V204 Q624 159 670 159 Z"></path>
+                        <path class="h_webflow_light is-short is-slow is-delay-2" pathLength="100" d="M1224 92 V203"></path>
+                        <path class="h_webflow_light is-short is-delay-3" pathLength="100" d="M348 390 H421"></path>
+                        <path class="h_webflow_light is-short is-slow is-delay" pathLength="100" d="M1095 536 H1205"></path>
                       </svg>
                     </div>
                   </div>
