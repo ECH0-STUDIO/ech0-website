@@ -285,42 +285,16 @@ img.h_partners_logo {
 	z-index: 1;
 	pointer-events: none;
 }
-.h_webflow_light {
+.h_webflow_glow {
 	fill: none;
 	stroke: #93FECC;
 	stroke-width: 2;
-	stroke-linecap: butt;
-	stroke-linejoin: round;
-	stroke-dasharray: 100 100;
-	stroke-dashoffset: 100;
 	opacity: 0;
-	animation: h-webflow-light 8s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+	filter: drop-shadow(0 0 6px rgba(147, 254, 204, 0.9)) drop-shadow(0 0 16px rgba(147, 254, 204, 0.45));
+	transition: opacity 0.4s ease;
 }
-.h_webflow_light.is-delay {
-	animation-delay: 1.6s;
-}
-.h_webflow_light.is-delay-2 {
-	animation-delay: 3.2s;
-}
-.h_webflow_light.is-delay-3 {
-	animation-delay: 4.8s;
-}
-.h_webflow_light.is-delay-4 {
-	animation-delay: 6.4s;
-}
-@keyframes h-webflow-light {
-	0% { stroke-dashoffset: 100; opacity: 1; }
-	30% { stroke-dashoffset: 0; opacity: 1; }
-	55% { stroke-dashoffset: 0; opacity: 1; }
-	75% { stroke-dashoffset: 0; opacity: 0; }
-	100% { stroke-dashoffset: 0; opacity: 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-	.h_webflow_light {
-		animation: none;
-		stroke-dasharray: none;
-		opacity: 1;
-	}
+.h_services_card:hover .h_webflow_glow {
+	opacity: 1;
 }
 @media screen and (max-width: 991px) {
 	.h_hero_content {
@@ -1765,11 +1739,7 @@ function initDesktopServiceMenu() {
                     <div class="h_webflow_graphic" aria-hidden="true">
                       <img src="/images/webflow-development-graphic-base.png" alt="" class="h_webflow_graphic_base">
                       <svg class="h_webflow_graphic_bolts" viewBox="0 0 1570 642" preserveAspectRatio="xMidYMid slice">
-                        <path class="h_webflow_light is-delay-3" pathLength="100" d="M348 391 H421"></path>
-                        <path class="h_webflow_light" pathLength="100" d="M373 95 H392 Q411 95 411 114 V183"></path>
-                        <path class="h_webflow_light is-delay" pathLength="100" d="M670 159.5 H900 Q945.5 159.5 945.5 205 V435 Q945.5 480.5 900 480.5 H670 Q624.5 480.5 624.5 435 V205 Q624.5 159.5 670 159.5 Z"></path>
-                        <path class="h_webflow_light is-delay-2" pathLength="100" d="M1224.5 92 V204"></path>
-                        <path class="h_webflow_light is-delay-4" pathLength="100" d="M1095 536 H1206"></path>
+                        <path class="h_webflow_glow" d="M670 159.5 H900 Q945.5 159.5 945.5 205 V435 Q945.5 480.5 900 480.5 H670 Q624.5 480.5 624.5 435 V205 Q624.5 159.5 670 159.5 Z"></path>
                       </svg>
                     </div>
                   </div>
